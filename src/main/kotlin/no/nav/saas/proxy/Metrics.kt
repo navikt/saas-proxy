@@ -18,6 +18,8 @@ object Metrics {
 
     val apiCalls: Gauge = registerLabelGauge("api_calls", "target_app", "path")
 
+    val onlyRedirectCalls: Counter = registerLabelCounter("only_redirect_calls_total", "ingress", "path")
+
     val tokenFetchFail: Counter = registerLabelCounter("token_fetch_fail", "target_alias", "token_type")
 
     val noAuth: Counter = registerLabelCounter("no_auth", "target_app")
