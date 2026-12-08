@@ -191,7 +191,9 @@
     "dp-datadeling": [
       "POST /dagpenger/datadeling/v1/perioder",
       "POST /dagpenger/datadeling/v1/soknader",
-      "POST /dagpenger/datadeling/v1/vedtak"
+      "POST /dagpenger/datadeling/v1/vedtak",
+      "POST /dagpenger/datadeling/v1/saker",
+      "GET /dagpenger/datadeling/v1/saker/.*"
     ]
   },
   "arbeidsforhold": {
